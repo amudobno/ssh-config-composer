@@ -1,0 +1,24 @@
+{
+  "fragment_dir": "~/.ssh/conf.d",
+  "render": {
+    "trim_trailing_whitespace": true,
+    "header": true
+  },
+  "fragments": [
+    {
+      "name": "10-base.conf",
+      "priority": 10,
+      "purpose": "global defaults"
+    },
+    {
+      "name": "20-work.conf",
+      "priority": 20,
+      "purpose": "bastion and jump hosts"
+    },
+    {
+      "name": "30-personal.conf",
+      "priority": 30,
+      "purpose": "personal hosts"
+    }
+  ]
+}
